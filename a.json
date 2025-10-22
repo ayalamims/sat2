@@ -1,0 +1,14 @@
+[
+  {
+    "username": "ivan123",
+    "password": "12345",
+    "name": "Иван Иванов",
+    "email": "ivan.i@study.com"
+  },
+  {
+    "username": "elena_chan",
+    "password": "5678",
+    "name": "Елена Петрова",
+    "email": "elena.p@study.com"
+  }
+]
